@@ -1,0 +1,7 @@
+{
+  "name": "SpotBuddy – Your Smart Companion for Nearby Places",
+  "description": "Find everything you need — anytime, anywhere — with SpotBuddy, your all-in-one location assistant! Whether you’re looking for a restaurant to dine in, a hotel to rest, a fuel station, or an ATM nearby, SpotBuddy helps you explore the world around you with just a tap.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
